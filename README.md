@@ -2,6 +2,24 @@
 
 面向 toB 企业的大模型转型范式展示站：首页列出全部范式，每个范式对应一段 Agent 提示词与一个可体验的 Demo。
 
+## 发布到 GitHub
+
+本地已完成首次提交。在 GitHub 新建空仓库（不要勾选 README），仓库名建议 `tob-llm-paradigm-collection`，然后执行：
+
+```bash
+cd /Users/wayne/Documents/tob-llm-paradigm-collection
+
+# 若尚未配置 Git 身份（仅需一次）
+git config --global user.name "你的名字"
+git config --global user.email "你的邮箱或 GitHub noreply 邮箱"
+
+# 将 YOUR_USERNAME 换成你的 GitHub 用户名
+git remote add origin https://github.com/YOUR_USERNAME/tob-llm-paradigm-collection.git
+git push -u origin main
+```
+
+使用 SSH 时把 `origin` 地址改为 `git@github.com:YOUR_USERNAME/tob-llm-paradigm-collection.git`。
+
 ## 本地运行
 
 ```bash
